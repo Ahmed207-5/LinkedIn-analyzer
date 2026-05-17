@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Profile Analyzer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="container">
+
+    <div class="hero">
+      <h1>LinkedIn Profile Analyzer</h1>
+      <p>
+        حلّل حسابك على LinkedIn واعرف نقاط القوة والضعف وطرق تحسين البروفايل
+      </p>
+    </div>
+
+    <div class="card input-card">
+      <input
+        type="text"
+        id="linkedinUrl"
+        placeholder="ادخل لينك البروفايل هنا"
+      />
+
+      <button id="analyzeBtn">
+        Analyze Profile
+      </button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <span>جاري تحليل البروفايل...</span>
+    </div>
+
+    <div id="results" class="results hidden">
+
+      <div class="score-box">
+        <div class="score-circle">
+          <span id="mainScore">87</span>
+        </div>
+
+        <div>
+          <h2>Profile Score</h2>
+          <p id="summaryText">
+            البروفايل احترافي لكن يحتاج بعض التحسينات لزيادة الظهور.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <div class="analysis-card">
+          <h3>Profile Photo</h3>
+          <div class="progress">
+            <div class="bar" id="photoBar"></div>
+          </div>
+          <p id="photoText"></p>
+        </div>
+
+        <div class="analysis-card">
+          <h3>Headline</h3>
+          <div class="progress">
+            <div class="bar" id="headlineBar"></div>
+          </div>
+          <p id="headlineText"></p>
+        </div>
+
+        <div class="analysis-card">
+          <h3>About Section</h3>
+          <div class="progress">
+            <div class="bar" id="aboutBar"></div>
+          </div>
+          <p id="aboutText"></p>
+        </div>
+
+        <div class="analysis-card">
+          <h3>Cover Image</h3>
+          <div class="progress">
+            <div class="bar" id="coverBar"></div>
+          </div>
+          <p id="coverText"></p>
+        </div>
+
+      </div>
+
+      <div class="tips-card">
+        <h2>AI Suggestions</h2>
+
+        <ul id="tipsList"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

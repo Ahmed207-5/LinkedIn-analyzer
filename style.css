@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 800;
+}
+
+.input-card {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.input-card input {
+  flex: 1;
+  padding: 18px;
+  border-radius: 16px;
+  border: none;
+}
+
+.input-card button {
+  border: none;
+  padding: 0 30px;
+  border-radius: 16px;
+  cursor: pointer;
+  background: linear-gradient(135deg,#2563eb,#7c3aed);
+  color: white;
+  font-size: 16px;
+}
+
+.analysis-card,
+.score-box,
+.tips-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 20px;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg,#2563eb,#9333ea);
+}
+
+.hidden {
+  display: none;
+}
